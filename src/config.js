@@ -1,7 +1,7 @@
 export const CONFIG = {
   name: "My Favorite Human",
   // Single source of truth for the date the countdown unlocks (and the label it shows).
-  birthday: "2026-12-30T00:00:00+05:00",
+  birthday: "2026-12-28T00:00:00+05:00",
   timezone: "Asia/Karachi",
   age: 19,
   password: "2007",
