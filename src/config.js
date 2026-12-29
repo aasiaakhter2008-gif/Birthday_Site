@@ -8,18 +8,18 @@ export const CONFIG = {
   music: "/music/dreamy-piano.mp3",
 
   memories: [
-    { image: "/images/memory-0.jpg", caption: "One of my favorite days." },
-    { image: "/images/memory-0.jpg", caption: "Our little moments." },
-    { image: "/images/memory-0.jpg", caption: "A memory to keep." },
-    { image: "/images/memory-0.jpg", caption: "Always us." },
-    { image: "/images/memory-0.jpg", caption: "That laugh I adore." },
-    { image: "/images/memory-0.jpg", caption: "Golden hour with you." },
-    { image: "/images/memory-0.jpg", caption: "A day worth repeating." },
-    { image: "/images/memory-0.jpg", caption: "My favorite kind of forever." },
-    { image: "/images/memory-0.jpg", caption: "Every moment with you feels special." },
-    { image: "/images/memory-0.jpg", caption: "My happiest place is beside you." },
-    { image: "/images/memory-0.jpg", caption: "Forever grateful for us." },
-    { image: "/images/memory-0.jpg", caption: "You make ordinary days unforgettable." }
+    { image: "/images/memory-1.jpg", caption: "One of my favorite days." },
+    { image: "/images/memory-2.jpg", caption: "Our little moments." },
+    { image: "/images/memory-3.jpg", caption: "A memory to keep." },
+    { image: "/images/memory-4.jpg", caption: "Always us." },
+    { image: "/images/memory-5.jpg", caption: "That laugh I adore." },
+    { image: "/images/memory-6.jpg", caption: "Golden hour with you." },
+    { image: "/images/memory-7.jpg", caption: "A day worth repeating." },
+    { image: "/images/memory-8.jpg", caption: "My favorite kind of forever." },
+    { image: "/images/memory-9.jpg", caption: "Every moment with you feels special." },
+    { image: "/images/memory-10.jpg", caption: "My happiest place is beside you." },
+    { image: "/images/memory-11.jpg", caption: "Forever grateful for us." },
+    { image: "/images/memory-12.jpg", caption: "You make ordinary days unforgettable." }
   ],
 
   reasons: [
